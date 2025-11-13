@@ -33,7 +33,7 @@ class UtilisateurService {
       };
   }
 
-  // 🔑 Connexion d'un utilisateur
+  // Connexion
   static Future<Map<String, dynamic>> login(String nomUtil, String motpass) async {
     final db = await DatabaseManager.db;
 
